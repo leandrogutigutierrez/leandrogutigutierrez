@@ -24,10 +24,3 @@
 ## 📫 Contáctame
 ✉️ gutiller50@gmail.com
 ```
-
----
-
-## Bio para el perfil (el campo Bio de GitHub)
-```
-🌐 Web Developer & AI Enthusiast | React · Python · Anthropic SDK
-💡 Construyo apps web potenciadas con IA | Freelance desde Cali 🇨🇴
